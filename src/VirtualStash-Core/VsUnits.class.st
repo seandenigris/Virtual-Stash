@@ -11,6 +11,18 @@ Class {
 	#package : 'VirtualStash-Core'
 }
 
+{ #category : 'examples' }
+VsUnits class >> exampleCurrencyReferences [
+	<gtExample>
+	^ #(dollar cent) collect: [ :aSymbol |
+		| unit reference |
+		unit := self named: aSymbol.
+		reference := AcUnitReference of: unit.
+		reference should equal: (AcUnitReference in: #virtualStash named: aSymbol).
+		reference resolve should be: unit.
+		reference ]
+]
+
 { #category : 'convenience' }
 VsUnits class >> named: aSymbol [
 
