@@ -40,18 +40,6 @@ VsUnits class >> quantity: aNumber of: aSymbolOrUnit [
 	^ unit * aNumber
 ]
 
-{ #category : 'persistence' }
-VsUnits class >> restoreFrom: anObject [
-
-	Units := anObject.
-]
-
-{ #category : 'persistence' }
-VsUnits class >> spData [
-
-	^ Units
-]
-
 { #category : 'accessing' }
 VsUnits class >> units [
 
